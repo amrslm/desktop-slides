@@ -1,0 +1,62 @@
+{
+ "series": "date-ideas",
+ "angle": "cozy at-home date nights for winter",
+ "title": "at-home winter date nights (under $25)",
+ "caption": "the hot chocolate bar turned into a full ranking competition. save this for later #datenight #dateideas #athomedate #winterdate",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "for cold nights in",
+   "text": "at-home winter date nights (under $25)",
+   "photo": "https://images.unsplash.com/photo-1606576328477-80bacbdeb8b8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "Ay2_l3Ax6Jc"
+  },
+  {
+   "kind": "item",
+   "n": 1,
+   "title": "homemade pizza night",
+   "detail": "store-bought dough, one sauce, you each pick toppings. about $15 for two.",
+   "photo": "https://images.unsplash.com/photo-1772631547196-1aeeaa4c2f7f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "PUGneTjeOqs"
+  },
+  {
+   "kind": "item",
+   "n": 2,
+   "title": "a hot chocolate bar",
+   "detail": "cocoa, marshmallows, peppermint, whipped cream. rank every combo you make.",
+   "photo": "https://images.unsplash.com/photo-1713288971566-40cd263c2792?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "0CV2-ALRBaU"
+  },
+  {
+   "kind": "item",
+   "n": 3,
+   "title": "puzzle and wine night",
+   "detail": "a 1000-piece puzzle, a slow playlist and a bottle you both like. no phones.",
+   "photo": "https://images.unsplash.com/photo-1612385763901-68857dd4c43c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "V9qc-JVKIBo"
+  },
+  {
+   "kind": "item",
+   "n": 4,
+   "title": "cook one big pot together",
+   "detail": "pick a stew or chili, chop side by side, play cards while it simmers.",
+   "photo": "https://images.unsplash.com/photo-1682996055064-599bec77fc62?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "RXM3rsigdRs"
+  },
+  {
+   "kind": "item",
+   "n": 5,
+   "title": "living room picnic",
+   "detail": "blanket on the floor, candles, a cheese board and a movie you both picked.",
+   "photo": "https://images.unsplash.com/photo-1790996681726-c992945edd73?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "cMr1SFgXrN8"
+  },
+  {
+   "kind": "end",
+   "text": "send this to them, then save it",
+   "sub": "i keep date ideas in Desktop: Save for Later so we actually do them",
+   "photo": "https://images.unsplash.com/photo-1765541268140-c40997e7a61b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "UiUGVMZnOr8"
+  }
+ ]
+}
