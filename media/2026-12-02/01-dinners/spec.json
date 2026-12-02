@@ -1,0 +1,62 @@
+{
+ "series": "dinners",
+ "angle": "30-minute dinners",
+ "title": "5 dinners on the table in 30 minutes",
+ "caption": "the shrimp pasta takes 20 minutes start to finish. save this for later #dinnerideas #easyrecipes #weeknightdinner #30minutemeals",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "30 minutes or less",
+   "text": "5 dinners on the table in 30 minutes",
+   "photo": "https://images.unsplash.com/photo-1742320882428-16be2ea31beb?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "-OxASwvAd2Y"
+  },
+  {
+   "kind": "item",
+   "n": 1,
+   "title": "lemon garlic shrimp pasta",
+   "detail": "spaghetti, shrimp, butter, garlic, lemon, parsley. 20 min.",
+   "photo": "https://images.unsplash.com/photo-1712062788549-4c0662717e4e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "E1o88qjG0Q8"
+  },
+  {
+   "kind": "item",
+   "n": 2,
+   "title": "teriyaki salmon bowls",
+   "detail": "salmon, soy, honey, garlic, ginger. over rice with broccoli. 25 min.",
+   "photo": "https://images.unsplash.com/photo-1684815595429-cf46bff6294f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "uLQEP0a5DOg"
+  },
+  {
+   "kind": "item",
+   "n": 3,
+   "title": "quick chicken tacos",
+   "detail": "rotisserie chicken, taco spice, warm tortillas, slaw, lime. 15 min.",
+   "photo": "https://images.unsplash.com/photo-1633243279656-0157b0b3cdd8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "Zi2fEt1XEy4"
+  },
+  {
+   "kind": "item",
+   "n": 4,
+   "title": "tomato gnocchi with mozzarella",
+   "detail": "store-bought gnocchi, crushed tomatoes, basil, torn mozzarella. 20 min.",
+   "photo": "https://images.unsplash.com/photo-1651773550746-b76fea3cfb70?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "bqs2XoayCt8"
+  },
+  {
+   "kind": "item",
+   "n": 5,
+   "title": "veggie fried rice",
+   "detail": "day-old rice, eggs, frozen peas and carrots, soy, scallions. 15 min.",
+   "photo": "https://images.unsplash.com/photo-1647093953000-9065ed6f85ef?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "g0dBbrGmMe0"
+  },
+  {
+   "kind": "end",
+   "text": "save this for your next weeknight",
+   "sub": "i keep every recipe i save in Desktop: Save for Later",
+   "photo": "https://images.unsplash.com/photo-1602738111450-ca565706aab5?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "yNgphRyGIB8"
+  }
+ ]
+}
