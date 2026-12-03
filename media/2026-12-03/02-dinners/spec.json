@@ -1,0 +1,62 @@
+{
+ "series": "dinners",
+ "angle": "one-pan dinners",
+ "title": "5 one-pan dinners for lazy weeknights",
+ "caption": "the sausage and potatoes one is on repeat at my place. save this for later #dinnerideas #easyrecipes #sheetpandinner #weeknightdinner",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "one pan, barely any dishes",
+   "text": "5 one-pan dinners for lazy weeknights",
+   "photo": "https://images.unsplash.com/photo-1534441596-341c8d7d0e51?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "asK-tikpD5A"
+  },
+  {
+   "kind": "item",
+   "n": 1,
+   "title": "sausage and potato tray bake",
+   "detail": "smoked sausage, baby potatoes, onion, paprika, rosemary. 425\u00b0F, 35 min.",
+   "photo": "https://images.unsplash.com/photo-1610631087218-f784839e48f1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "neapFA-k76c"
+  },
+  {
+   "kind": "item",
+   "n": 2,
+   "title": "honey garlic drumsticks",
+   "detail": "drumsticks, honey, soy, garlic. roast with carrots at 425\u00b0F, 40 min.",
+   "photo": "https://images.unsplash.com/photo-1764756995069-4a0b5f31d792?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "tBUgcNRubXA"
+  },
+  {
+   "kind": "item",
+   "n": 3,
+   "title": "salmon and broccoli",
+   "detail": "salmon, broccoli, olive oil, garlic, lemon. one tray, 400\u00b0F, 15 min.",
+   "photo": "https://images.unsplash.com/photo-1632420758649-a9bde11730ef?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "gx6Lq831PNw"
+  },
+  {
+   "kind": "item",
+   "n": 4,
+   "title": "sheet pan chicken fajitas",
+   "detail": "sliced chicken, peppers, onion, fajita spice. into warm tortillas. 25 min.",
+   "photo": "https://images.unsplash.com/photo-1756821753481-31183e985c76?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "Dwn0oxy42e4"
+  },
+  {
+   "kind": "item",
+   "n": 5,
+   "title": "baked gnocchi",
+   "detail": "store-bought gnocchi, marinara, mozzarella, basil. one dish, 25 min.",
+   "photo": "https://images.unsplash.com/photo-1650475972369-4579ce5e8b71?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "l45QVRM79Sk"
+  },
+  {
+   "kind": "end",
+   "text": "save this for your next grocery run",
+   "sub": "i keep every recipe i save in Desktop: Save for Later",
+   "photo": "https://images.unsplash.com/photo-1633275912033-3db03945b7fb?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "dh2b5fadWqA"
+  }
+ ]
+}
