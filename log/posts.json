@@ -547,5 +547,41 @@
   "privacy": "PUBLIC_TO_EVERYONE",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=-1506456421371592650",
   "status": "scheduled"
+ },
+ {
+  "date": "2026-12-03",
+  "time": "08:30",
+  "folder": "media/2026-12-03/01-date-ideas",
+  "series": "date-ideas",
+  "angle": "cheap date ideas",
+  "title": "winter dates under $20 for two",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=-3805701415774433413",
+  "status": "scheduled"
+ },
+ {
+  "date": "2026-12-03",
+  "time": "13:00",
+  "folder": "media/2026-12-03/02-dinners",
+  "series": "dinners",
+  "angle": "one-pan dinners",
+  "title": "5 one-pan dinners for lazy weeknights",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=-4825830976535770887",
+  "status": "scheduled"
+ },
+ {
+  "date": "2026-12-03",
+  "time": "19:00",
+  "folder": "media/2026-12-03/03-gift-guides",
+  "series": "gift-guides",
+  "angle": "gifts for him that aren't socks",
+  "title": "gifts for him that aren't a gift card",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=-9079890785212546959",
+  "status": "scheduled"
  }
 ]
