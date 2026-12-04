@@ -583,5 +583,41 @@
   "privacy": "PUBLIC_TO_EVERYONE",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=-9079890785212546959",
   "status": "scheduled"
+ },
+ {
+  "date": "2026-12-04",
+  "time": "08:30",
+  "folder": "media/2026-12-04/01-gift-guides",
+  "series": "gift-guides",
+  "angle": "stocking stuffers that aren't junk",
+  "title": "stocking stuffers that get used",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=5320730735132820576",
+  "status": "scheduled"
+ },
+ {
+  "date": "2026-12-04",
+  "time": "13:00",
+  "folder": "media/2026-12-04/02-date-ideas",
+  "series": "date-ideas",
+  "angle": "date ideas that aren't dinner and a movie",
+  "title": "dates that aren't dinner and a movie",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=-452185311382843725",
+  "status": "scheduled"
+ },
+ {
+  "date": "2026-12-04",
+  "time": "19:00",
+  "folder": "media/2026-12-04/03-dinners",
+  "series": "dinners",
+  "angle": "dinners that taste like takeout",
+  "title": "5 takeout copycats for tonight",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=8229124902269308146",
+  "status": "scheduled"
  }
 ]
