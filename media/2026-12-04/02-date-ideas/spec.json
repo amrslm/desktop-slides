@@ -1,0 +1,62 @@
+{
+ "series": "date-ideas",
+ "angle": "date ideas that aren't dinner and a movie",
+ "title": "dates that aren't dinner and a movie",
+ "caption": "the gingerbread showdown gets competitive fast. save this for later #dateideas #datenight #holidaydates #winterdate",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "holiday edition",
+   "text": "dates that aren't dinner and a movie",
+   "photo": "https://images.unsplash.com/photo-1546887402-a6ace0e04671?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "eNkEDqYYXrk"
+  },
+  {
+   "kind": "item",
+   "n": 1,
+   "title": "drive to see the lights",
+   "detail": "find the most extra street in town, bring cocoa in a thermos, rank houses.",
+   "photo": "https://images.unsplash.com/photo-1732919560838-a3209d3b131a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "QizdAJNl-1Y"
+  },
+  {
+   "kind": "item",
+   "n": 2,
+   "title": "go ice skating",
+   "detail": "outdoor rinks pop up all month. holding hands counts as technique.",
+   "photo": "https://images.unsplash.com/photo-1550035213-d042e26b45e0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "8bH7yjcaFD4"
+  },
+  {
+   "kind": "item",
+   "n": 3,
+   "title": "cookie decorating night",
+   "detail": "bake sugar cookies, set out icing and sprinkles, judge the worst one.",
+   "photo": "https://images.unsplash.com/photo-1642511842792-993e9b8cd0f8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "Uob05epD1qg"
+  },
+  {
+   "kind": "item",
+   "n": 4,
+   "title": "walk a holiday market",
+   "detail": "browse the stalls, split something warm, pick a $10 gift for each other.",
+   "photo": "https://images.unsplash.com/photo-1765044203136-fa42c59771ff?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "d0sB-mg46Cw"
+  },
+  {
+   "kind": "item",
+   "n": 5,
+   "title": "gingerbread house showdown",
+   "detail": "two kits, one timer. the winner picks the next date.",
+   "photo": "https://images.unsplash.com/photo-1765769312125-e54d8fd7b076?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "Hm8uarCzOjo"
+  },
+  {
+   "kind": "end",
+   "text": "send this to them, then save it",
+   "sub": "i keep date ideas in Desktop: Save for Later so we actually do them",
+   "photo": "https://images.unsplash.com/photo-1641473012723-18666fc9ef36?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "dLZ9ceuji8U"
+  }
+ ]
+}
