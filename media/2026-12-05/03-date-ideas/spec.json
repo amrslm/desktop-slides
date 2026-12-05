@@ -1,0 +1,62 @@
+{
+ "series": "date-ideas",
+ "angle": "rainy day dates",
+ "title": "rainy day dates that beat staying in",
+ "caption": "the bookstore one is our favorite. save this for later #dateideas #rainydaydate #datenight #winterdate",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "for this weekend",
+   "text": "rainy day dates that beat staying in",
+   "photo": "https://images.unsplash.com/photo-1701865186052-7741b965ceac?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "5Ypkk925XDk"
+  },
+  {
+   "kind": "item",
+   "n": 1,
+   "title": "a pottery class",
+   "detail": "messy, hands-on, and you both take home whatever you made. about 2 hours.",
+   "photo": "https://images.unsplash.com/photo-1771523350533-a831d1f703a7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "_g41T51ECR4"
+  },
+  {
+   "kind": "item",
+   "n": 2,
+   "title": "the aquarium",
+   "detail": "dim, quiet and made for wandering slowly. go late afternoon when it's calm.",
+   "photo": "https://images.unsplash.com/photo-1612899691018-0674c2a1742c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "bWDPm6KDa84"
+  },
+  {
+   "kind": "item",
+   "n": 3,
+   "title": "bowling and fries",
+   "detail": "cheap, low-pressure, and someone always demands a rematch.",
+   "photo": "https://images.unsplash.com/photo-1763819527303-54f4dee70709?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "gh4mX8Ry_bY"
+  },
+  {
+   "kind": "item",
+   "n": 4,
+   "title": "a bookstore swap",
+   "detail": "15 minutes to pick a book for each other, then read them over coffee.",
+   "photo": "https://images.unsplash.com/photo-1761384979966-546eb28f60a7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "d4ihyyeoHQw"
+  },
+  {
+   "kind": "item",
+   "n": 5,
+   "title": "a museum late night",
+   "detail": "lots of museums stay open late one night a week. check yours.",
+   "photo": "https://images.unsplash.com/photo-1788014120145-2fff8f0561c3?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "3-HfXy57iBI"
+  },
+  {
+   "kind": "end",
+   "text": "save this for the next rainy weekend",
+   "sub": "i keep date ideas in Desktop: Save for Later so we actually do them",
+   "photo": "https://images.unsplash.com/photo-1659975366937-8124e6ea4cef?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "zEClaeHfd_k"
+  }
+ ]
+}

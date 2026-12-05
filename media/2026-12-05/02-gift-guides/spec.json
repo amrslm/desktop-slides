@@ -1,0 +1,62 @@
+{
+ "series": "gift-guides",
+ "angle": "gifts for mom",
+ "title": "gifts for mom she won't return (under $40)",
+ "caption": "the photo book gets her every single time. save this for later #giftsformom #giftideas #christmasgifts #giftguide",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "gift guide",
+   "text": "gifts for mom she won't return (under $40)",
+   "photo": "https://images.unsplash.com/photo-1608825154649-2e9bb4cd4211?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "Afjk-6oFzPE"
+  },
+  {
+   "kind": "item",
+   "n": 1,
+   "title": "satin pillowcases",
+   "detail": "softer on hair and skin, feels like a hotel bed. usually under $25 a pair.",
+   "photo": "https://images.unsplash.com/photo-1636967665863-b48872cc6d01?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "Feykis2y7sE"
+  },
+  {
+   "kind": "item",
+   "n": 2,
+   "title": "a heated throw blanket",
+   "detail": "for the mom who's always cold on the couch. plenty of good ones under $40.",
+   "photo": "https://images.unsplash.com/photo-1773101883619-d4399cdbfcf4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "Bq--HKJqx1Q"
+  },
+  {
+   "kind": "item",
+   "n": 3,
+   "title": "a printed photo book",
+   "detail": "this year's photos off your phone and onto paper. small ones run $20-30.",
+   "photo": "https://images.unsplash.com/photo-1769021488255-c58d0b4748f0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "e2rq-DTNW-M"
+  },
+  {
+   "kind": "item",
+   "n": 4,
+   "title": "warm lined slippers",
+   "detail": "the cozy kind she'd never buy herself. most land between $25 and $40.",
+   "photo": "https://images.unsplash.com/photo-1734898537962-2dc575c99e11?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "8ujxdKH3FQ8"
+  },
+  {
+   "kind": "item",
+   "n": 5,
+   "title": "a plant she can't kill",
+   "detail": "a snake plant or pothos in a nice pot. needs water every few weeks.",
+   "photo": "https://images.unsplash.com/photo-1599009944997-3544a939813c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "m4kw7twpA6k"
+  },
+  {
+   "kind": "end",
+   "text": "send this to your siblings, then save it",
+   "sub": "i keep my gift list in Desktop: Save for Later",
+   "photo": "https://images.unsplash.com/photo-1637575587720-152b0471d747?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "TAoCCxoYivA"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "series": "dinners",
+ "angle": "lunches to meal prep on sunday",
+ "title": "meal prep lunches that reheat well",
+ "caption": "the turkey chili is even better on day 3. save this for later #mealprep #mealprepideas #lunchideas #easyrecipes",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "prep sunday, eat all week",
+   "text": "meal prep lunches that reheat well",
+   "photo": "https://images.unsplash.com/photo-1666819691716-827f78d892f3?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "PRPJcBFP9rk"
+  },
+  {
+   "kind": "item",
+   "n": 1,
+   "title": "chicken burrito bowls",
+   "detail": "rice, spiced chicken, black beans, lots of corn, salsa. keeps 4 days.",
+   "photo": "https://images.unsplash.com/photo-1762631383378-115f2d4cbe07?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "6XDDOrCMs64"
+  },
+  {
+   "kind": "item",
+   "n": 2,
+   "title": "turkey chili",
+   "detail": "ground turkey, kidney beans, tomatoes, chili powder. one pot, freezes well.",
+   "photo": "https://images.unsplash.com/photo-1729450412050-6c00ec592e34?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "72oTVZs_730"
+  },
+  {
+   "kind": "item",
+   "n": 3,
+   "title": "red lentil dal with rice",
+   "detail": "red lentils, onion, garlic, cumin, turmeric. 30 min, thicker every day.",
+   "photo": "https://images.unsplash.com/photo-1788604619692-120407b7207c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "ZvKo4k3xKIs"
+  },
+  {
+   "kind": "item",
+   "n": 4,
+   "title": "a pan of lasagna",
+   "detail": "bake once on sunday, cut into squares, reheat a slice in 2 minutes.",
+   "photo": "https://images.unsplash.com/photo-1767065583952-e932c354bca6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "-BHFKS0kk-U"
+  },
+  {
+   "kind": "item",
+   "n": 5,
+   "title": "creamy shrimp pasta",
+   "detail": "penne, shrimp, garlic, tomato cream sauce. add a splash of water to reheat.",
+   "photo": "https://images.unsplash.com/photo-1708585119379-763d485b9b85?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "WNPR_UPN9Fg"
+  },
+  {
+   "kind": "end",
+   "text": "save this before sunday's grocery run",
+   "sub": "i keep every recipe i save in Desktop: Save for Later",
+   "photo": "https://images.unsplash.com/photo-1766600608362-b774d67eea65?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "BK06Y-049ZA"
+  }
+ ]
+}
