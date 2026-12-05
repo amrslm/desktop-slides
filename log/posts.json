@@ -619,5 +619,41 @@
   "privacy": "PUBLIC_TO_EVERYONE",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=8229124902269308146",
   "status": "scheduled"
+ },
+ {
+  "date": "2026-12-05",
+  "time": "08:30",
+  "folder": "media/2026-12-05/01-dinners",
+  "series": "dinners",
+  "angle": "lunches to meal prep on sunday",
+  "title": "meal prep lunches that reheat well",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=1010902447476723436",
+  "status": "scheduled"
+ },
+ {
+  "date": "2026-12-05",
+  "time": "13:00",
+  "folder": "media/2026-12-05/02-gift-guides",
+  "series": "gift-guides",
+  "angle": "gifts for mom",
+  "title": "gifts for mom she won't return (under $40)",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=8145229644711151933",
+  "status": "scheduled"
+ },
+ {
+  "date": "2026-12-05",
+  "time": "19:00",
+  "folder": "media/2026-12-05/03-date-ideas",
+  "series": "date-ideas",
+  "angle": "rainy day dates",
+  "title": "rainy day dates that beat staying in",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=3598444185757174222",
+  "status": "scheduled"
  }
 ]
