@@ -19,7 +19,7 @@
     },
     {
       "id": "date-ideas",
-      "weight": 4,
+      "weight": 5,
       "save_line": "i keep date ideas in Desktop: Save for Later so we actually do them",
       "angles": [
         "date ideas that aren't dinner and a movie",
@@ -29,12 +29,14 @@
         "fall and winter date ideas",
         "first date ideas that aren't awkward",
         "anniversary ideas that feel personal",
-        "cozy at-home date nights for winter"
+        "cozy at-home date nights for winter",
+        "holiday date ideas for december",
+        "at-home date night games and challenges"
       ]
     },
     {
       "id": "gift-guides",
-      "weight": 3,
+      "weight": 2,
       "save_line": "i keep my gift list in Desktop: Save for Later",
       "angles": [
         "gifts for him that aren't socks",

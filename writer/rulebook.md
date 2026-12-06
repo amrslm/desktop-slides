@@ -65,3 +65,7 @@ The goal of every post: a list people want to **save** and **send to someone**. 
   ]
 }
 ```
+
+## Learned
+
+- Date-idea posts get shared when one item is a playful competition or game for two (hot chocolate bar ranking, gingerbread showdown): include one such item and name it in the caption line. (2026-12-06: 13 of 14 shares came from the two posts that did this.)
