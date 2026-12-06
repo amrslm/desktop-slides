@@ -1,0 +1,62 @@
+{
+ "series": "gift-guides",
+ "angle": "gifts for coffee people",
+ "title": "gifts for coffee lovers (all under $30)",
+ "caption": "the pour-over set is the one they'll use every single morning. save this for later #giftideas #coffeelover #christmasgifts #giftguide",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "gift guide",
+   "text": "gifts for coffee lovers (all under $30)",
+   "photo": "https://images.unsplash.com/photo-1577590835286-1cdd24c08fd7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "wl5lJvJhkRM"
+  },
+  {
+   "kind": "item",
+   "n": 1,
+   "title": "a pour-over dripper set",
+   "detail": "ceramic or glass dripper plus filters. slower, better coffee. about $25.",
+   "photo": "https://images.unsplash.com/photo-1522825397800-ddf6405fc258?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "x-8DF-Ry0Zo"
+  },
+  {
+   "kind": "item",
+   "n": 2,
+   "title": "beans from a local roaster",
+   "detail": "ask for a bag roasted this week. whole beans stay fresh longer. $15-20.",
+   "photo": "https://images.unsplash.com/photo-1522120378538-41fb9564bc75?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "ybn7jei_-i4"
+  },
+  {
+   "kind": "item",
+   "n": 3,
+   "title": "double-wall glass cups",
+   "detail": "show off the latte art and keep it hot longer. a set of two is about $20.",
+   "photo": "https://images.unsplash.com/photo-1596018589878-217d8603c4c6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "hqqC5uZn6PA"
+  },
+  {
+   "kind": "item",
+   "n": 4,
+   "title": "an insulated travel mug",
+   "detail": "keeps coffee hot for hours. get one with a leakproof lid. about $25.",
+   "photo": "https://images.unsplash.com/photo-1729177983380-38ff7030e9f7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "h2oI1Y6NkuU"
+  },
+  {
+   "kind": "item",
+   "n": 5,
+   "title": "a hand coffee grinder",
+   "detail": "fresh-ground beans, no outlet needed. basic burr ones run about $30.",
+   "photo": "https://images.unsplash.com/photo-1741170112939-e972f019c81d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "slKuKiSLkG0"
+  },
+  {
+   "kind": "end",
+   "text": "save this before the holidays sneak up",
+   "sub": "i keep my gift list in Desktop: Save for Later",
+   "photo": "https://images.unsplash.com/photo-1604936243528-8fc27e66ece6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "374abd8l9pU"
+  }
+ ]
+}
