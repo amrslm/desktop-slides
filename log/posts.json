@@ -655,5 +655,41 @@
   "privacy": "PUBLIC_TO_EVERYONE",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=3598444185757174222",
   "status": "scheduled"
+ },
+ {
+  "date": "2026-12-06",
+  "time": "08:30",
+  "folder": "media/2026-12-06/01-gift-guides",
+  "series": "gift-guides",
+  "angle": "gifts for the person who's always cold",
+  "title": "gifts for friends who run cold (under $40)",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=-9012295485301633274",
+  "status": "scheduled"
+ },
+ {
+  "date": "2026-12-06",
+  "time": "13:00",
+  "folder": "media/2026-12-06/02-date-ideas",
+  "series": "date-ideas",
+  "angle": "holiday date ideas for december",
+  "title": "december dates to do before christmas",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=6475897479740017882",
+  "status": "scheduled"
+ },
+ {
+  "date": "2026-12-06",
+  "time": "19:00",
+  "folder": "media/2026-12-06/03-dinners",
+  "series": "dinners",
+  "angle": "cozy soups for cold nights",
+  "title": "5 soups for a cold sunday night",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=-6227385961040752940",
+  "status": "scheduled"
  }
 ]
