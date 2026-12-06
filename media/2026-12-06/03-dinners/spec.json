@@ -1,0 +1,62 @@
+{
+ "series": "dinners",
+ "angle": "cozy soups for cold nights",
+ "title": "5 soups for a cold sunday night",
+ "caption": "the french onion one is worth the hour of caramelizing. save this for later #souprecipes #dinnerideas #easyrecipes #comfortfood",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "one pot, so cozy",
+   "text": "5 soups for a cold sunday night",
+   "photo": "https://images.unsplash.com/photo-1761936763596-4bcb3c7a22e7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "qO8r4QztY1M"
+  },
+  {
+   "kind": "item",
+   "n": 1,
+   "title": "chicken wonton soup",
+   "detail": "frozen wontons, chicken broth, ginger, bok choy, scallions. 20 minutes.",
+   "photo": "https://images.unsplash.com/photo-1584003397078-45ef96d6174d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "P5IhVmH6FoM"
+  },
+  {
+   "kind": "item",
+   "n": 2,
+   "title": "creamy tomato soup",
+   "detail": "canned tomatoes, onion, garlic, a splash of cream. dunk grilled cheese.",
+   "photo": "https://images.unsplash.com/photo-1659480150417-25f9f0d5ca2e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "DWyiKuiqHbE"
+  },
+  {
+   "kind": "item",
+   "n": 3,
+   "title": "french onion soup",
+   "detail": "slow-cooked onions, beef broth, toasted bread, melted gruyere on top.",
+   "photo": "https://images.unsplash.com/photo-1782023035913-59403dfb45d2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "GUquOgOxlm4"
+  },
+  {
+   "kind": "item",
+   "n": 4,
+   "title": "loaded potato soup",
+   "detail": "potatoes, butter, stock, milk. top with cheddar, bacon and chives.",
+   "photo": "https://images.unsplash.com/photo-1642463002619-f6e168821c56?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "rDTTH5vDTOA"
+  },
+  {
+   "kind": "item",
+   "n": 5,
+   "title": "lemony chicken veggie soup",
+   "detail": "chicken, carrots, potatoes, tomatoes, a big squeeze of lemon. 45 minutes.",
+   "photo": "https://images.unsplash.com/photo-1611068120879-531d290f60d6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "sEDqpbojThw"
+  },
+  {
+   "kind": "end",
+   "text": "save this before the next cold snap",
+   "sub": "i keep every recipe i save in Desktop: Save for Later",
+   "photo": "https://images.unsplash.com/photo-1720457118628-011967312e9a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "K-6daiWf4OY"
+  }
+ ]
+}
