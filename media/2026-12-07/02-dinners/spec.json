@@ -1,0 +1,62 @@
+{
+ "series": "dinners",
+ "angle": "dinners for when you're too tired to cook",
+ "title": "5 dinners for nights you can't be bothered",
+ "caption": "the egg fried rice saves me every single week. save this for later #dinnerideas #easyrecipes #lazydinner #quickmeals",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "15 minutes or less",
+   "text": "5 dinners for nights you can't be bothered",
+   "photo": "https://images.unsplash.com/photo-1663159857524-efe7a5404f03?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "4HnWRpLmRKk"
+  },
+  {
+   "kind": "item",
+   "n": 1,
+   "title": "egg fried rice",
+   "detail": "day-old rice, 2 eggs, frozen peas, soy sauce, scallions. 12 minutes.",
+   "photo": "https://images.unsplash.com/photo-1644158774550-9ca827a9bc37?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "Mi3DdeSSLgQ"
+  },
+  {
+   "kind": "item",
+   "n": 2,
+   "title": "crispy quesadillas",
+   "detail": "tortillas, shredded cheese, leftover chicken or black beans. 10 minutes.",
+   "photo": "https://images.unsplash.com/photo-1719957770167-bb66133ba808?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "NTZpME8URX8"
+  },
+  {
+   "kind": "item",
+   "n": 3,
+   "title": "garlic cherry tomato pasta",
+   "detail": "spaghetti, a pint of cherry tomatoes, garlic, olive oil, basil. 15 minutes.",
+   "photo": "https://images.unsplash.com/photo-1728078465591-5728aa76425b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "q24w96LU1Mk"
+  },
+  {
+   "kind": "item",
+   "n": 4,
+   "title": "upgraded instant ramen",
+   "detail": "add a soft egg, scallions and a spoon of chili crisp. 8 minutes.",
+   "photo": "https://images.unsplash.com/photo-1661511826111-5ec87d02f99f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "fEcztzz-8mE"
+  },
+  {
+   "kind": "item",
+   "n": 5,
+   "title": "tomato soup + grilled cheese",
+   "detail": "carton tomato soup and a buttery grilled cheese for dunking. 15 minutes.",
+   "photo": "https://images.unsplash.com/photo-1629978444652-82a762b94041?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "YiqziqijOLA"
+  },
+  {
+   "kind": "end",
+   "text": "save this for the next long day",
+   "sub": "i keep every recipe i save in Desktop: Save for Later",
+   "photo": "https://images.unsplash.com/photo-1766393030567-2204662b0be2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "92THtRPi_zc"
+  }
+ ]
+}

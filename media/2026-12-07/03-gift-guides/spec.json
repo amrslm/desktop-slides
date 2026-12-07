@@ -1,0 +1,62 @@
+{
+ "series": "gift-guides",
+ "angle": "gifts for dad that aren't a tie",
+ "title": "gifts for dad he'll actually use (under $50)",
+ "caption": "the cast iron is the one he'll still be using in 20 years. save this for later #giftsfordad #giftideas #christmasgifts #giftguide",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "gift guide",
+   "text": "gifts for dad he'll actually use (under $50)",
+   "photo": "https://images.unsplash.com/photo-1794123880374-694370990af1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "R5C6HmWuCNg"
+  },
+  {
+   "kind": "item",
+   "n": 1,
+   "title": "a cast iron skillet",
+   "detail": "lasts for decades and gets better with use. usually $25-35.",
+   "photo": "https://images.unsplash.com/photo-1603038124597-2c5c207edf47?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "0q4CX__U5cE"
+  },
+  {
+   "kind": "item",
+   "n": 2,
+   "title": "a rechargeable flashlight",
+   "detail": "bright enough for the garage, the car or a power outage. around $20-30.",
+   "photo": "https://images.unsplash.com/photo-1536008099709-60d7f3b9f247?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "u31ORSD2hD4"
+  },
+  {
+   "kind": "item",
+   "n": 3,
+   "title": "a sturdy grill tool set",
+   "detail": "long tongs, spatula and brush that won't bend. about $25-40.",
+   "photo": "https://images.unsplash.com/photo-1508615263227-c5d58c1e5821?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "jeiqzOgwwKU"
+  },
+  {
+   "kind": "item",
+   "n": 4,
+   "title": "a heavy flannel shirt",
+   "detail": "warm enough for yard work, soft enough to wear all weekend. $30-45.",
+   "photo": "https://images.unsplash.com/photo-1611312449412-6cefac5dc3e4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "xFmXLq_KJxg"
+  },
+  {
+   "kind": "item",
+   "n": 5,
+   "title": "an old family photo, framed",
+   "detail": "dig one out of your phone, print it big, frame it. under $30.",
+   "photo": "https://images.unsplash.com/photo-1785119774560-febc81d4f361?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "bb8wS6znw_o"
+  },
+  {
+   "kind": "end",
+   "text": "save this before the holidays sneak up",
+   "sub": "i keep my gift list in Desktop: Save for Later",
+   "photo": "https://images.unsplash.com/photo-1771161040736-d8e1fe392e9f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+   "unsplash_id": "gxFYrGJgI0k"
+  }
+ ]
+}
