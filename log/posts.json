@@ -691,5 +691,41 @@
   "privacy": "PUBLIC_TO_EVERYONE",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=-6227385961040752940",
   "status": "scheduled"
+ },
+ {
+  "date": "2026-12-07",
+  "time": "08:30",
+  "folder": "media/2026-12-07/01-date-ideas",
+  "series": "date-ideas",
+  "angle": "at-home date night games and challenges",
+  "title": "at-home date games that get competitive",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=-3720833891129081251",
+  "status": "scheduled"
+ },
+ {
+  "date": "2026-12-07",
+  "time": "13:00",
+  "folder": "media/2026-12-07/02-dinners",
+  "series": "dinners",
+  "angle": "dinners for when you're too tired to cook",
+  "title": "5 dinners for nights you can't be bothered",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=2064320483040053519",
+  "status": "scheduled"
+ },
+ {
+  "date": "2026-12-07",
+  "time": "19:00",
+  "folder": "media/2026-12-07/03-gift-guides",
+  "series": "gift-guides",
+  "angle": "gifts for dad that aren't a tie",
+  "title": "gifts for dad he'll actually use (under $50)",
+  "slides": 7,
+  "privacy": "PUBLIC_TO_EVERYONE",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7809446&openWithPostUuid=2952732335249835060",
+  "status": "scheduled"
  }
 ]
