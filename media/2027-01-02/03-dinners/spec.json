@@ -1,0 +1,55 @@
+{
+ "series": "dinners",
+ "angle": "one-pot cozy dinners for winter",
+ "title": "5 one-pot dinners for cold january nights",
+ "caption": "the white bean one is the sleeper hit. save this for later #dinnerideas #onepotmeals #easyrecipes #winterrecipes",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "one pot, fewer dishes",
+   "text": "5 one-pot dinners for cold january nights",
+   "q": "dutch oven stew"
+  },
+  {
+   "kind": "item",
+   "n": 1,
+   "title": "tuscan white bean stew",
+   "detail": "cannellini, sausage, kale, garlic, a parmesan rind. 35 minutes.",
+   "q": "white bean kale soup"
+  },
+  {
+   "kind": "item",
+   "n": 2,
+   "title": "chicken and rice",
+   "detail": "thighs browned, then rice, broth and lemon in the same pot. 40 minutes.",
+   "q": "chicken and rice pot"
+  },
+  {
+   "kind": "item",
+   "n": 3,
+   "title": "beef chili",
+   "detail": "ground beef, two kinds of beans, tomatoes, cumin. better the next day.",
+   "q": "bowl of chili"
+  },
+  {
+   "kind": "item",
+   "n": 4,
+   "title": "creamy tomato orzo",
+   "detail": "orzo cooked in broth and crushed tomatoes, a splash of cream. 25 minutes.",
+   "q": "tomato orzo"
+  },
+  {
+   "kind": "item",
+   "n": 5,
+   "title": "chicken noodle soup",
+   "detail": "carrots, celery, thighs and egg noodles. 45 minutes, start to finish.",
+   "q": "chicken noodle soup"
+  },
+  {
+   "kind": "end",
+   "text": "save this for your next grocery run",
+   "sub": "i keep every recipe i save in Desktop: Save for Later",
+   "q": "cozy kitchen winter"
+  }
+ ]
+}

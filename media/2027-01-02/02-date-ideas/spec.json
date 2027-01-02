@@ -1,0 +1,15 @@
+{
+  "series": "date-ideas",
+  "angle": "taste-test and bake-off date nights",
+  "title": "blind taste-test date nights (under $25)",
+  "caption": "the cookie bake-off got very heated. save this for later #datenight #datenightideas #athomedate #couplegoals",
+  "slides": [
+    { "kind": "cover", "kicker": "for this weekend", "text": "blind taste-test date nights (under $25)", "q": "couple tasting food kitchen" },
+    { "kind": "item", "n": 1, "title": "blind chocolate ranking", "detail": "4 bars from cheap to fancy, no labels. score each, then reveal the prices.", "q": "chocolate bars pieces" },
+    { "kind": "item", "n": 2, "title": "cookie bake-off", "detail": "same dough, each of you adds your own mix-ins. a friend picks the winner.", "q": "chocolate chip cookies baking tray" },
+    { "kind": "item", "n": 3, "title": "guess the chip flavor", "detail": "pour 5 bags into plain bowls. whoever names the most picks the movie.", "q": "potato chips bowls" },
+    { "kind": "item", "n": 4, "title": "instant ramen upgrade battle", "detail": "two packs, 20 minutes, whatever's in the fridge. taste and vote.", "q": "ramen bowl egg" },
+    { "kind": "item", "n": 5, "title": "hot sauce ladder", "detail": "5 sauces, mild to hot, on plain chips. first to tap out does the dishes.", "q": "hot sauce bottles" },
+    { "kind": "end", "text": "send this to them, then save it", "sub": "i keep date ideas in Desktop: Save for Later so we actually do them", "q": "cozy evening candles table" }
+  ]
+}
